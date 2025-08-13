@@ -1,0 +1,17 @@
+.head{
+    margin-left: 400px;
+    background-color: white;
+    width: 600px;
+    border-radius: 10px;
+}
+.head2{
+    height: 150px;
+    width: 100%;
+    background-color: rgb(235, 220, 10);
+    border-radius: 10px;
+    color: white;
+    margin-top: 10px;
+}
+.main{
+    min-height: 100vh;
+}
